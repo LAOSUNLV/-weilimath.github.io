@@ -5,32 +5,22 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<h2>Published Articles</h2>
+<hr>
 
-{% include base_path %}
+<p>
+[2] <strong>W. Li</strong>, L. Wu and Y. Zuo,
+Noncommutative Bochner–Riesz means associated with Fourier–Bessel expansions,
+<em>Math. Z.</em> <strong>313</strong> (2026), no. 3, Paper No. 55.
+<a href="https://doi.org/10.1007/s00209-026-04071-y">[DOI]</a>
+</p>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<p>
+[1] <strong>W. Li</strong> and L. Wu,
+Weighted norm inequalities for multilinear strongly singular Calderón–Zygmund operators on RD-spaces,
+<em>Math. Nachr.</em> <strong>297</strong> (2024), no. 2, 657–680.
+<a href="https://doi.org/10.1002/mana.202200435">[DOI]</a>
+</p>
 
-
-
+<h2>Preprints</h2>
+<hr>
