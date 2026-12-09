@@ -22,7 +22,7 @@ repository               : "LAOSUNLV/-weilimath.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "weili.jpg"
   name             : "Wei Li"
   pronouns         :
   bio              : "Harmonic Analysis and Probability"
